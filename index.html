@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhotoTrace: لقى التصويرة الأصلية</title>
+<meta name="description" content="برنامج ويندوز للمصورين: عطيه الصورة لي صيفط ليك الكليان، وهو يلقى الملف الأصلي فالحاسوب ديالك. جربو 7 أيام فابور.">
+<meta property="og:title" content="PhotoTrace: لقى التصويرة الأصلية"><meta property="og:description" content="عطيه صورة الكليان، وهو يلقى الملف الأصلي فالحاسوب ديالك. جربو 7 أيام فابور.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://meissour.github.io/phototrace/"><meta property="og:image" content="https://meissour.github.io/phototrace/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#181615"><link rel="icon" href="img/icon.svg">
+<style>
+@font-face{font-family:Cairo;src:url(font/Cairo-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Cairo;src:url(font/Cairo-SemiBold.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:Cairo;src:url(font/Cairo-Black.ttf);font-weight:900;font-display:swap}
+:root{color-scheme:dark;--bg:#181615;--panel:#24201d;--line:#403934;--ink:#f6efe4;--dim:#c0b5a8;--amber:#ffb84d;--dark:#241a08}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.8 Cairo,Tahoma,sans-serif;overflow-x:clip}
+h1,h2{font-weight:900;line-height:1.35;text-wrap:balance}h1{font-size:clamp(32px,4.3vw,56px)}h2{font-size:clamp(27px,3.6vw,40px)}h3{font-size:20px;font-weight:600}
+img,video{display:block;max-width:100%;height:auto}a{color:inherit}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}.in{max-width:1200px;margin:auto}
+nav{display:flex;align-items:center;gap:12px;padding:18px max(5vw,16px);font:600 21px Cairo,sans-serif}nav img{width:38px}nav a{margin-inline-start:auto;font-size:16px;padding:10px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:10px 32px;border-radius:14px;background:var(--amber);color:var(--dark);font-weight:900;font-size:20px;text-decoration:none}.btn:hover{background:#ffcb7a}.btn svg{width:25px;flex:none}
+.alt{background:none;color:inherit;border:2px solid currentColor;font-weight:600;font-size:18px}.alt:hover{background:#ffffff1c}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0 14px}.dim{color:var(--dim)}.small{font-size:15px}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,5vw,72px);align-items:center;padding-top:20px}
+.lead{font-size:clamp(18px,1.9vw,22px);margin-top:16px;max-width:30em}
+.pic{position:relative;padding:0 0 34px 12%}.pic>img{width:100%;aspect-ratio:1/1.06;object-fit:cover;object-position:50% 30%;border-radius:18px}
+.ph{position:absolute;left:0;bottom:0;width:36%;border:8px solid #050505;border-radius:28px;background:#efe7dc;overflow:hidden;box-shadow:0 22px 50px #000a;color:#262321}.ph img{width:100%;aspect-ratio:.8;object-fit:cover;object-position:50% 20%}.ph p{font:600 14px/1.5 Cairo;padding:9px 11px 13px}
+.path{position:absolute;right:16px;bottom:52px;max-width:52%;background:#181615f0;border-radius:11px;padding:9px 14px;font:600 14px/1.6 Cairo}.path code{display:block;font:13px/1.5 Consolas,monospace;direction:ltr;text-align:left;overflow-wrap:anywhere;color:var(--amber)}
+.film{background:var(--amber);color:var(--dark)}.film .in{display:grid;grid-template-columns:.8fr 1.4fr;gap:clamp(24px,4vw,60px);align-items:center}.film video{width:100%;border-radius:18px;background:#000}
+.row{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}.row+.row{margin-top:clamp(44px,6vw,84px)}.row:nth-child(even){grid-template-columns:1fr 1.35fr}.row:nth-child(even) img{order:2}.row img{width:100%;border-radius:14px;border:1px solid var(--line)}.row p{margin-top:12px}
+ol{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px;padding:0;list-style:none;counter-reset:n}ol li{counter-increment:n;background:var(--panel);border-radius:18px;padding:24px}ol li:before{content:counter(n);font:900 38px/1.2 Cairo;color:var(--amber)}
+.light{background:#f3e9da;color:#262321;color-scheme:light}.light .dim{color:#5f554b}.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px)}.two ul{padding-inline-start:20px;margin-top:12px}.two li{margin-top:7px}
+code{overflow-wrap:anywhere;direction:ltr;unicode-bidi:isolate}
+footer{text-align:center}footer .acts{justify-content:center}
+@media(max-width:820px){.hero,.film .in,.row,.row:nth-child(even),.two,ol{grid-template-columns:minmax(0,1fr)}.row:nth-child(even) img{order:0}.btn{width:100%}.pic{padding-left:8%}}
+</style></head><body>
+<nav><img src="img/icon.svg" alt="" width="38" height="38"><span dir="ltr">PhotoTrace</span><a href="https://wa.me/212702419492">تواصل معنا</a></nav>
+<header class="band hero" style="max-width:1320px;margin:auto"><div><h1>عطيه صورة الكليان، <br>يلقى ليك الأصلية</h1>
+<p class="lead dim">الكليان كيصيفط ليك صورة من التيليفون، والملف الكبير ضايع وسط آلاف التصاور. PhotoTrace كيقلب فالحاسوب ديالك وكيفتح ليك الضوسي ديالها.</p>
+<div class="acts"><a class="btn" href="https://github.com/meissour/phototrace/releases/latest/download/PhotoTrace-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>حمل البرنامج</a><a class="btn alt" href="#film">شوف الفيديو</a></div>
+<p class="dim small">7 أيام تجربة فابور. النسخة 1.3.0، 42 ميغا، ويندوز 10 و11 (64 bit).</p></div>
+<div class="pic"><img src="img/orig.jpg" width="900" height="954" alt="الصورة الأصلية ديال عروسة بالقفطان"><div class="path">لقيناها<code>S:\Studio\2026\Mariages\Mariage-14-juin\DSC_2041.jpg</code></div><div class="ph"><img src="img/client.jpg" width="360" height="450" alt="نفس الصورة مقصوصة كيما جات من التيليفون"><p>السلام، بغيت هاد الصورة مكبرة</p></div></div></header>
+<section class="film band" id="film"><div class="in"><div><h2>شوفو خدام فأقل من دقيقة</h2><p>من صورة الواتساب حتى للملف الأصلي، وكيفاش كيلقى نفس الشخص فتصاور أخرى.</p></div><video controls preload="none" poster="img/poster.jpg" width="1920" height="1080" src="PhotoTrace-ad.mp4"></video></div></section>
+<main><section class="band"><div class="in">
+<div class="row"><img src="img/found.png" width="1200" height="800" alt="شاشة البرنامج: لقى الصورة الأصلية بنسبة 99% ومعاها سمية الضوسي" loading="lazy"><div><h2>الصورة، الضوسي، والتاريخ</h2><p class="dim">واخا تكون صورة الكليان صغيرة، مقصوصة ولا مبدلين ليها الألوان. كليكة وحدة على «فتح الضوسي» وكتلقى الملف محدد قدامك.</p></div></div>
+<div class="row"><img src="img/face.png" width="1200" height="800" alt="شاشة البرنامج: تصاور أخرى ديال نفس الشخص" loading="lazy"><div><h2>ما كايناش نفس الصورة؟ قلب بالوجه</h2><p class="dim">كيجيب ليك التصاور الأخرى لي فيها نفس الشخص، مرتبين بالضوسي. الوجوه كيتشابهو، داكشي علاش ديما تأكد بعينيك قبل ما تعطي الصورة للكليان.</p></div></div>
+<div class="row"><img src="img/deep.png" width="1200" height="800" alt="شاشة البرنامج: البحث الثاني لقى صورة صعيبة" loading="lazy"><div><h2>بحث ثاني للتصاور الصعاب</h2><p class="dim">إلا ما كانش البحث الأول متأكد، البرنامج كيعاود يفتح الملفات الأصلية وكيقارنهم بالتفصيل، وحتى إلا كانت الصورة مقلوبة بحال المراية.</p></div></div>
+</div></section>
+<section class="band" style="background:#100e0d"><div class="in"><h2>كيفاش تثبتو</h2><ol>
+<li><h3>حمل الملف وحلو</h3><p class="dim">ما كيطلبش المودباس ديال الأدمين.</p></li>
+<li><h3>إلا بان ليك تحذير ويندوز</h3><p class="dim">يقدر يبان ليك SmartScreen حيت البرنامج جديد وما عندوش توقيع رقمي مؤدى عليه. كليكي على <bdi dir="ltr">Informations complémentaires</bdi> ومن بعد <bdi dir="ltr">Exécuter quand même</bdi>.</p></li>
+<li><h3>زيد الضوسي ديال الخدمة</h3><p class="dim">أول مرة كيحفظ التصاور، وتقدر تعطل شوية إلا كان الأرشيف كبير. من بعد كيزيد غير الجداد.</p></li></ol>
+<div class="acts"><a class="btn" href="https://github.com/meissour/phototrace/releases/latest/download/PhotoTrace-Setup.exe">حمل البرنامج</a></div></div></section>
+<section class="band light"><div class="in two"><div><h2>التصاور ديالك كيبقاو عندك</h2><p style="margin-top:12px">البحث كلو كيوقع وسط الحاسوب، بلا أنترنيت وبلا حساب. البرنامج ما كينقل، ما كيبدل، وما كيمسح حتى صورة من الأرشيف ديالك.</p></div>
+<div><h2>قبل ما تحمل</h2><ul><li>كيقرا JPG، PNG، WebP، TIFF، BMP، GIF، PSD، وملفات RAW بحال CR2، CR3، NEF، ARW وDNG.</li><li>ما كيقراش HEIC ديال الآيفون: حول الصورة لـ JPG، ولا دير ليها كابتير.</li><li>كاين بالدارجة، العربية، الفرنسية والإنجليزية.</li><li>من بعد 7 أيام كيطلب كود التفعيل. الكود كيخدم فحاسوب واحد.</li></ul>
+<p class="dim small" style="margin-top:16px">باش تتأكد من الملف، SHA-256:<br><code>746a7eafb3b3ae1943b7628baa1cd3cf586bf11b3c745c068d58913b458aee48</code></p></div></div></section></main>
+<footer class="band"><div class="in"><h2>بغيتي كود التفعيل ولا عندك سؤال؟</h2><div class="acts"><a class="btn" href="https://wa.me/212702419492">واتساب <span dir="ltr">0702419492</span></a><a class="btn alt" href="mailto:meissour@gmail.com">meissour@gmail.com</a></div>
+<p class="dim small">التصاور لي فهاد الصفحة من Pexels، ماشي ديال زبناء. <a href="THIRD-PARTY.txt">رخص المكتبات المستعملة</a></p></div></footer>
+</body></html>
